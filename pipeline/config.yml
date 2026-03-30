@@ -1,0 +1,18 @@
+# fullstack-pipeline configuration
+
+# 默认构建方案: shipany | full-stack | mksaas | gstack-auto
+default_build: shipany
+
+# 是否跳过验证层（已有 spec 时设为 true）
+skip_validation: false
+
+# 是否自动进入增长层（发布后自动触发）
+auto_growth: true
+
+# 发布目标: vercel | cloudflare | both
+deploy_target: vercel
+
+# gstack-auto 设置（当 default_build: gstack-auto 时生效）
+gstack_auto:
+  parallel_runs: 3
+  rounds: 2
